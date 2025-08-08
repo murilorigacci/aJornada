@@ -177,3 +177,175 @@ if (poderMascarado <= 0) {
 
 console.log("");
 console.log("🏁 FIM DO CAPÍTULO - Aguarde o próximo nível da aventura!");
+
+//🏰 NÍVEL 3: O CASTELO DOS ARRAYS
+
+// === NOVOS ELEMENTOS PARA O CASTELO DOS ARRAYS ===
+// Inventário mágico - primeira coleção arcana
+let inventario = ["Poção de Vida", "Adaga das Sombras", "Veste das Nuvens"];
+let aliados = ["Kaito, o Mestre da Furtividade", "Hana, a Curandeira do Vento", "Jiro, o Tanka da Terra"];
+let inimigosEncontrados = ["Kage, a Ninja da Sombra", "Goro, o Samurai de Terra", "Yumi, a Sacerdotisa da Água"];
+let salasCastelo = ["Biblioteca Perdida", "Armadilha de Lava", "Torre do Monstro"];
+let tesouroColetado = [];
+
+console.log("🏰 === " + nome + " ADENTRA O CASTELO DA MALDIÇÃO ===");
+console.log("Após as vitórias dos níveis anteriores, nosso herói chegou ao castelo lendário...");
+console.log("Inventário inicial: " + inventario.length + " itens mágicos");
+
+//2 📦 ARRAYS - AS COLEÇÕES ARCANAS
+
+// === CAPÍTULO 1: DESCOBERTA DAS COLEÇÕES ARCANAS ===
+console.log("");
+console.log("🗝️ CAPÍTULO 1: Os Baús Arcanos do Castelo");
+
+// 3.5.1. Declaração e inicialização
+let pocoesEncontradas = ["Velocidade somrbia", "Passo de Pena", "Invisibilidade"];
+let armadilhasAtiradas = []; // Array vazio - será preenchido na aventura
+
+// 3.5.2. Acesso e modificação de elementos
+console.log("🧪 Primeira poção encontrada: " + pocoesEncontradas[0]);
+console.log("⚗️ Total de poções mágicas: " + pocoesEncontradas.length);
+
+// Modificando elemento específico
+inventario[0] = "Poção de Velocidade do Trovão"; // Upgrade da poção!
+console.log("✨ " + nome + " aprimorou uma poção!");
+
+// 3.5.3. Métodos de array fundamentais
+inventario.push("Anel de Proteção"); // Adiciona no final
+console.log("💍 Novo item adicionado! Inventário: " + inventario);
+
+let itemRemovido = inventario.pop(); // Remove do final
+console.log("📤 Item removido: " + itemRemovido);
+console.log("🎒 Inventário atual: " + inventario);
+
+// 3 🔄 FOR LOOP TRADICIONAL - O RITUAL DA REPETIÇÃO
+// === CAPÍTULO 2: O RITUAL DA EXPLORAÇÃO ===
+console.log("");
+console.log("⚔️ CAPÍTULO 2: Explorando as Masmorras do Além");
+
+// Explorando cada sala do castelo usando for tradicional
+console.log("🗺️ Começando exploração das " + salasCastelo.length + " salas mágicas...");
+
+for (let i = 0; i < salasCastelo.length; i++) {
+console.log("🚪 Sala " + (i + 1) + ": " + salasCastelo[i]);
+
+// Lógica diferente para cada sala baseada no índice
+if (i === 0) {
+console.log("📚 " + nome+ " encontra segredos antigos!");
+experiencia += 50;
+} else if (i === 1) {
+console.log("💎 Cristais brilhantes concedem poder mistico!");
+tesouroColetado.push("Cristal Mistico");
+} else {
+console.log("⏰ O tempo distorce ao redor de " + nome + "!");
+vidaAtual -= 10; // Pequeno dano temporal
+}
+}
+
+console.log("📊 Exploração completa! XP: " + experiencia + " | Vida: " + vidaAtual);
+
+// 4 🤝 GERENCIAMENTO DE ALIADOS COM FOR
+// === CAPÍTULO 3: A UNIÃO DOS ALIADOS ===
+console.log("");
+console.log("🤝 CAPÍTULO 3: Reunindo os Aliados Arcanos");
+
+// Recrutando aliados com for tradicional
+console.log("🏹 " + nome + " convoca seus aliados para a batalha final:");
+
+for (let i = 0; i < aliados.length; i++) {
+let aliado = aliados[i];
+console.log("⚡ Aliado " + (i + 1) + ": " + aliado + " se junta à missão!");
+
+// Cada posição no array determina habilidade especial
+if (i === 0) { // Primeiro aliado - Líder mágico
+console.log("🔮 Como líder mágico, " + aliado + " multiplica o poder da equipe!");
+ouro += 50;
+} else if (i === 1) { // Segundo aliado - Defensor
+console.log("🛡️ Como defensor principal, " + aliado + " fortalece a resistência!");
+vidaMaxima += 30;
+} else { // Demais aliados - Especialistas
+console.log("🏹 Como especialista, " + aliado + " aprimora táticas de combate!");
+experiencia += 40;
+}
+}
+
+console.log("🎖️ Equipe completa! Ouro: " + ouro + " | Vida máxima: " + vidaMaxima);
+
+// 5 ⚔️ BATALHA FINAL - ARRAYS E FOR COMBINADOS
+// === CAPÍTULO 4: A BATALHA FINAL DOS ARRAYS ===
+console.log("");
+console.log("🐉 CAPÍTULO 4: Confronto com as Criaturas Malignas");
+
+// Sistema de batalha usando arrays e for tradicional
+let inimigosBatalha = ["Guardião do Além", "Senhor das Profundezas", "Dragão da Sombras"];
+let danoRecebido = [];
+
+console.log("💀 " + nome + " enfrenta " + inimigosBatalha.length + " inimigos épicos!");
+
+// Batalha usando for tradicional para controle preciso
+for (let i = 0; i < inimigosBatalha.length; i++) {
+let inimigo = inimigosBatalha[i];
+let dano = Math.floor(Math.random() * 30) + 10; // Dano entre 10 e 39
+
+console.log("⚔️ Rodada " + (i + 1) + " - Enfrentando: " + inimigo);
+console.log("💥 " + nome + " causa " + dano + " de dano!");
+
+danoRecebido.push(dano); // Armazena dano para cálculos posteriores
+
+// Lógica especial para cada rodada baseada no índice
+if (i === 0) {
+console.log("💎 Primeira vitória! Cristais fragmentados concedem bônus!");
+tesouroColetado.push("Fragmento de Cristal");
+} else if (i === 1) {
+console.log("🌑 Segunda batalha! O além drena energia, mas " + nome + " resiste!");
+vidaAtual -= 15;
+} else {
+console.log("🔥 Batalha final! O dragão recua! Vitória épica alcançada!");
+experiencia += 100;
+tesouroColetado.push("Adaga do Dragão");
+}
+}
+
+// Calculando estatísticas da batalha usando for tradicional
+let danoTotal = 0;
+for (let i = 0; i < danoRecebido.length; i++) {
+danoTotal += danoRecebido[i];
+console.log("📊 Rodada " + (i + 1) + " - Dano: " + danoRecebido[i]);
+}
+
+console.log("⚡ Dano total causado: " + danoTotal);
+console.log("🏆 Tesouros coletados: " + tesouroColetado.length + " itens épicos!");
+
+// 6 📜 EPÍLOGO ÉPICO - A LENDA CONTINUA
+// === EPÍLOGO: O MESTRE DOS ARRAYS ===
+console.log("");
+console.log("👑 === EPÍLOGO: " + nome + " - CONQUISTADOR DO CASTELO ===");
+
+// Estatísticas finais da jornada
+console.log("📈 Estatísticas Finais da Aventura:");
+console.log("• Nível alcançado: " + nivel);
+console.log("• Experiência total: " + experiencia);
+console.log("• Vida restante: " + vidaAtual + "/" + vidaMaxima);
+console.log("• Ouro acumulado: " + ouro);
+console.log("• Itens no inventário: " + inventario.length);
+console.log("• Aliados conquistados: " + aliados.length);
+console.log("• Tesouros épicos: " + tesouroColetado.length);
+
+// === ADICIONE SUAS 10+ LINHAS ÉPICAS DE CONTINUAÇÃO AQUI ===
+console.log("");
+console.log("🌟 A LENDA CONTINUA...");
+console.log("Após acabar com o Castelo da Maldição, " + nome + " se sentia diferente.");
+console.log("O poder de tudo que ele derrotou estava mexendo com ele como nunca visto antes.");
+console.log("Então com a ajuda de seus aliados ele foi atrás dde uma solução para controlar tanto poder.");
+console.log("Então ele foi em vários templos ao redor do mundo, até achar um templo no japão que tinha um monge que conseguia ajudá-lo");
+console.log("Depois de horas de conversa com o monge, ele foi atrás dos itens necessários para seu ritual para aprender a controlar seu poder.");
+console.log("Ele derrotou inúmeros montros poderosos até conseguir os itens.");
+console.log("Slade voltou até o templo com os itens e fez o ritual.");
+console.log("Depois de dias após a batalha final ele aprendeu a controlar seu poder, tornando-se o ninja mais forte do mundo.");
+console.log("Assim ele voltou a sua vida de herói, salvando todos que precisavam da sua ajuda.");
+console.log("Mas tudo isso era apenas o começo de uma coisa maior.");
+console.log("Pois " + nome + " provou lidar com qualquer poder que aparecer em sua frente:");
+console.log("⚡ NINJA DO TROVÃO ⚡");
+
+console.log("");
+console.log("🎯 FIM DO NÍVEL 3 | AGUARDE FUTURAS AVENTURAS NA ACADEMIA DOS CÓDIGOS! 🎯");
